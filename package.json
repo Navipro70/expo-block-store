@@ -1,0 +1,46 @@
+{
+  "name": "expo-block-store",
+  "version": "0.1.0",
+  "description": "Expo module wrapping the Android Block Store API (Google Play Services) — persist small tokens or identifiers that survive app uninstall/reinstall and transfer to a new device, with no sign-in. iOS and web are safe no-ops.",
+  "main": "index.ts",
+  "types": "index.ts",
+  "license": "MIT",
+  "author": "Dmitry Matatov <dima.matatoff@yandex.ru>",
+  "homepage": "https://github.com/Navipro70/expo-block-store#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Navipro70/expo-block-store.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Navipro70/expo-block-store/issues"
+  },
+  "keywords": [
+    "expo",
+    "expo-modules",
+    "react-native",
+    "android",
+    "block-store",
+    "blockstore",
+    "google-play-services",
+    "backup",
+    "restore",
+    "reinstall",
+    "token",
+    "credentials",
+    "identity",
+    "persistent-id",
+    "cross-device"
+  ],
+  "files": [
+    "index.ts",
+    "expo-module.config.json",
+    "android",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "expo": "*",
+    "expo-modules-core": "*",
+    "react-native": "*"
+  }
+}
