@@ -35,7 +35,7 @@ class ExpoBlockStoreModule : Module() {
       }
       val data = StoreBytesData.Builder()
         .setBytes(value.toByteArray(Charsets.UTF_8))
-        .setKeys(listOf(key))
+        .setKey(key)
         .setShouldBackupToCloud(shouldBackupToCloud)
         .build()
       client.storeBytes(data)

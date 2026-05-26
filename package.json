@@ -1,6 +1,6 @@
 {
   "name": "expo-block-store",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Expo module wrapping the Android Block Store API (Google Play Services) — persist small tokens or identifiers that survive app uninstall/reinstall and transfer to a new device, with no sign-in. iOS and web are safe no-ops.",
   "main": "index.ts",
   "types": "index.ts",
